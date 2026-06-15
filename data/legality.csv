@@ -1,0 +1,901 @@
+country,iso3,region,category,substance,use_type,status,notes,source,source_url,as_of
+United States,USA,Americas,Cannabis,Cannabis,recreational,Decriminalized,Legal recreationally in many states; illegal at the federal level.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Canada,CAN,Americas,Cannabis,Cannabis,recreational,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Mexico,MEX,Americas,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Brazil,BRA,Americas,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Argentina,ARG,Americas,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Colombia,COL,Americas,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Uruguay,URY,Americas,Cannabis,Cannabis,recreational,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Chile,CHL,Americas,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Peru,PER,Americas,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Bolivia,BOL,Americas,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Ecuador,ECU,Americas,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+United Kingdom,GBR,Europe,Cannabis,Cannabis,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+France,FRA,Europe,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Germany,DEU,Europe,Cannabis,Cannabis,recreational,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Spain,ESP,Europe,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Portugal,PRT,Europe,Cannabis,Cannabis,recreational,Decriminalized,All drugs decriminalized for personal use since 2001.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Italy,ITA,Europe,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Netherlands,NLD,Europe,Cannabis,Cannabis,recreational,Decriminalized,Sale tolerated in licensed coffeeshops under a non-prosecution policy.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Belgium,BEL,Europe,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Switzerland,CHE,Europe,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Austria,AUT,Europe,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Sweden,SWE,Europe,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Norway,NOR,Europe,Cannabis,Cannabis,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Denmark,DNK,Europe,Cannabis,Cannabis,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Finland,FIN,Europe,Cannabis,Cannabis,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Iceland,ISL,Europe,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Ireland,IRL,Europe,Cannabis,Cannabis,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Poland,POL,Europe,Cannabis,Cannabis,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Czechia,CZE,Europe,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Greece,GRC,Europe,Cannabis,Cannabis,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Romania,ROU,Europe,Cannabis,Cannabis,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Hungary,HUN,Europe,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Russia,RUS,Europe,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Ukraine,UKR,Europe,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+South Africa,ZAF,Africa,Cannabis,Cannabis,recreational,Decriminalized,Private adult use and cultivation legal per 2018 Constitutional Court ruling.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Morocco,MAR,Africa,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Nigeria,NGA,Africa,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Egypt,EGY,Africa,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Kenya,KEN,Africa,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Ghana,GHA,Africa,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Israel,ISR,Middle East,Cannabis,Cannabis,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Turkey,TUR,Middle East,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Saudi Arabia,SAU,Middle East,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Iran,IRN,Middle East,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+United Arab Emirates,ARE,Middle East,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+India,IND,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+China,CHN,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Japan,JPN,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+South Korea,KOR,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Thailand,THA,Asia,Cannabis,Cannabis,recreational,Medical/therapeutic only,"Decriminalized in 2022, then re-tightened toward medical-only from 2024-25.",Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Indonesia,IDN,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Philippines,PHL,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Vietnam,VNM,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Singapore,SGP,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Malaysia,MYS,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Pakistan,PAK,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Afghanistan,AFG,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Kazakhstan,KAZ,Asia,Cannabis,Cannabis,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+Australia,AUS,Oceania,Cannabis,Cannabis,recreational,Decriminalized,Legal for personal use in the ACT; criminal or decriminalized elsewhere.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+New Zealand,NZL,Oceania,Cannabis,Cannabis,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legality_of_cannabis,2026-06
+United States,USA,Americas,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Canada,CAN,Americas,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Mexico,MEX,Americas,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Brazil,BRA,Americas,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Argentina,ARG,Americas,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Colombia,COL,Americas,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Uruguay,URY,Americas,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Chile,CHL,Americas,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Peru,PER,Americas,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Bolivia,BOL,Americas,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Ecuador,ECU,Americas,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+United Kingdom,GBR,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+France,FRA,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Germany,DEU,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Spain,ESP,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Portugal,PRT,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Italy,ITA,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Netherlands,NLD,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Belgium,BEL,Europe,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Switzerland,CHE,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Austria,AUT,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Sweden,SWE,Europe,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Norway,NOR,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Denmark,DNK,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Finland,FIN,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Iceland,ISL,Europe,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Ireland,IRL,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Poland,POL,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Czechia,CZE,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Greece,GRC,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Romania,ROU,Europe,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Hungary,HUN,Europe,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Russia,RUS,Europe,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Ukraine,UKR,Europe,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+South Africa,ZAF,Africa,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Morocco,MAR,Africa,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Nigeria,NGA,Africa,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Egypt,EGY,Africa,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Kenya,KEN,Africa,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Ghana,GHA,Africa,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Israel,ISR,Middle East,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Turkey,TUR,Middle East,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Saudi Arabia,SAU,Middle East,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Iran,IRN,Middle East,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+United Arab Emirates,ARE,Middle East,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+India,IND,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+China,CHN,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Japan,JPN,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+South Korea,KOR,Asia,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Thailand,THA,Asia,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Indonesia,IDN,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Philippines,PHL,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Vietnam,VNM,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Singapore,SGP,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Malaysia,MYS,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Pakistan,PAK,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Afghanistan,AFG,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Kazakhstan,KAZ,Asia,Cannabis,Cannabis,medical,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+Australia,AUS,Oceania,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+New Zealand,NZL,Oceania,Cannabis,Cannabis,medical,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Medical_cannabis,2026-06
+United States,USA,Americas,Psychedelics,Psilocybin,recreational,Medical/therapeutic only,Supervised therapeutic use in Oregon and Colorado; decriminalized in several cities.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Canada,CAN,Americas,Psychedelics,Psilocybin,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Mexico,MEX,Americas,Psychedelics,Psilocybin,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Brazil,BRA,Americas,Psychedelics,Psilocybin,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Argentina,ARG,Americas,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Colombia,COL,Americas,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Uruguay,URY,Americas,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Chile,CHL,Americas,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Peru,PER,Americas,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Bolivia,BOL,Americas,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Ecuador,ECU,Americas,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+United Kingdom,GBR,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+France,FRA,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Germany,DEU,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Spain,ESP,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Portugal,PRT,Europe,Psychedelics,Psilocybin,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Italy,ITA,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Netherlands,NLD,Europe,Psychedelics,Psilocybin,recreational,Legal,"Mushrooms banned, but psilocybin-containing truffles are sold legally.",Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Belgium,BEL,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Switzerland,CHE,Europe,Psychedelics,Psilocybin,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Austria,AUT,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Sweden,SWE,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Norway,NOR,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Denmark,DNK,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Finland,FIN,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Iceland,ISL,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Ireland,IRL,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Poland,POL,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Czechia,CZE,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Greece,GRC,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Romania,ROU,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Hungary,HUN,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Russia,RUS,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Ukraine,UKR,Europe,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+South Africa,ZAF,Africa,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Morocco,MAR,Africa,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Nigeria,NGA,Africa,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Egypt,EGY,Africa,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Kenya,KEN,Africa,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Ghana,GHA,Africa,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Israel,ISR,Middle East,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Turkey,TUR,Middle East,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Saudi Arabia,SAU,Middle East,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Iran,IRN,Middle East,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+United Arab Emirates,ARE,Middle East,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+India,IND,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+China,CHN,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Japan,JPN,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+South Korea,KOR,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Thailand,THA,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Indonesia,IDN,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Philippines,PHL,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Vietnam,VNM,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Singapore,SGP,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Malaysia,MYS,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Pakistan,PAK,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Afghanistan,AFG,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Kazakhstan,KAZ,Asia,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+Australia,AUS,Oceania,Psychedelics,Psilocybin,recreational,Medical/therapeutic only,Authorised psychiatrists may prescribe for treatment-resistant depression (2023).,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+New Zealand,NZL,Oceania,Psychedelics,Psilocybin,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Legal_status_of_psilocybin_mushrooms,2026-06
+United States,USA,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Canada,CAN,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Mexico,MEX,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Brazil,BRA,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Argentina,ARG,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Colombia,COL,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Uruguay,URY,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Chile,CHL,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Peru,PER,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Bolivia,BOL,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Ecuador,ECU,Americas,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+United Kingdom,GBR,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+France,FRA,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Germany,DEU,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Spain,ESP,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Portugal,PRT,Europe,Psychedelics,LSD,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Italy,ITA,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Netherlands,NLD,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Belgium,BEL,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Switzerland,CHE,Europe,Psychedelics,LSD,recreational,Medical/therapeutic only,Limited compassionate-use authorisations for assisted therapy.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Austria,AUT,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Sweden,SWE,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Norway,NOR,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Denmark,DNK,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Finland,FIN,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Iceland,ISL,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Ireland,IRL,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Poland,POL,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Czechia,CZE,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Greece,GRC,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Romania,ROU,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Hungary,HUN,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Russia,RUS,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Ukraine,UKR,Europe,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+South Africa,ZAF,Africa,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Morocco,MAR,Africa,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Nigeria,NGA,Africa,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Egypt,EGY,Africa,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Kenya,KEN,Africa,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Ghana,GHA,Africa,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Israel,ISR,Middle East,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Turkey,TUR,Middle East,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Saudi Arabia,SAU,Middle East,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Iran,IRN,Middle East,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+United Arab Emirates,ARE,Middle East,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+India,IND,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+China,CHN,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Japan,JPN,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+South Korea,KOR,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Thailand,THA,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Indonesia,IDN,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Philippines,PHL,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Vietnam,VNM,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Singapore,SGP,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Malaysia,MYS,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Pakistan,PAK,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Afghanistan,AFG,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Kazakhstan,KAZ,Asia,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+Australia,AUS,Oceania,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+New Zealand,NZL,Oceania,Psychedelics,LSD,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/LSD,2026-06
+United States,USA,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Canada,CAN,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Mexico,MEX,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Brazil,BRA,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Argentina,ARG,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Colombia,COL,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Uruguay,URY,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Chile,CHL,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Peru,PER,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Bolivia,BOL,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Ecuador,ECU,Americas,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+United Kingdom,GBR,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+France,FRA,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Germany,DEU,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Spain,ESP,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Portugal,PRT,Europe,Psychedelics,MDMA,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Italy,ITA,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Netherlands,NLD,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Belgium,BEL,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Switzerland,CHE,Europe,Psychedelics,MDMA,recreational,Medical/therapeutic only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Austria,AUT,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Sweden,SWE,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Norway,NOR,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Denmark,DNK,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Finland,FIN,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Iceland,ISL,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Ireland,IRL,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Poland,POL,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Czechia,CZE,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Greece,GRC,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Romania,ROU,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Hungary,HUN,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Russia,RUS,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Ukraine,UKR,Europe,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+South Africa,ZAF,Africa,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Morocco,MAR,Africa,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Nigeria,NGA,Africa,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Egypt,EGY,Africa,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Kenya,KEN,Africa,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Ghana,GHA,Africa,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Israel,ISR,Middle East,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Turkey,TUR,Middle East,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Saudi Arabia,SAU,Middle East,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Iran,IRN,Middle East,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+United Arab Emirates,ARE,Middle East,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+India,IND,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+China,CHN,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Japan,JPN,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+South Korea,KOR,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Thailand,THA,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Indonesia,IDN,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Philippines,PHL,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Vietnam,VNM,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Singapore,SGP,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Malaysia,MYS,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Pakistan,PAK,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Afghanistan,AFG,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Kazakhstan,KAZ,Asia,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+Australia,AUS,Oceania,Psychedelics,MDMA,recreational,Medical/therapeutic only,Authorised psychiatrists may prescribe for PTSD (2023).,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+New Zealand,NZL,Oceania,Psychedelics,MDMA,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/MDMA,2026-06
+United States,USA,Americas,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Canada,CAN,Americas,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Mexico,MEX,Americas,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Brazil,BRA,Americas,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Argentina,ARG,Americas,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Colombia,COL,Americas,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Uruguay,URY,Americas,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Chile,CHL,Americas,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Peru,PER,Americas,Stimulants,Cocaine,recreational,Illegal,Cocaine illegal; traditional coca-leaf use is legal.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Bolivia,BOL,Americas,Stimulants,Cocaine,recreational,Illegal,Cocaine illegal; traditional coca-leaf chewing is legal and protected.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Ecuador,ECU,Americas,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+United Kingdom,GBR,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+France,FRA,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Germany,DEU,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Spain,ESP,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Portugal,PRT,Europe,Stimulants,Cocaine,recreational,Decriminalized,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Italy,ITA,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Netherlands,NLD,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Belgium,BEL,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Switzerland,CHE,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Austria,AUT,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Sweden,SWE,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Norway,NOR,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Denmark,DNK,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Finland,FIN,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Iceland,ISL,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Ireland,IRL,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Poland,POL,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Czechia,CZE,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Greece,GRC,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Romania,ROU,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Hungary,HUN,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Russia,RUS,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Ukraine,UKR,Europe,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+South Africa,ZAF,Africa,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Morocco,MAR,Africa,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Nigeria,NGA,Africa,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Egypt,EGY,Africa,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Kenya,KEN,Africa,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Ghana,GHA,Africa,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Israel,ISR,Middle East,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Turkey,TUR,Middle East,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Saudi Arabia,SAU,Middle East,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Iran,IRN,Middle East,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+United Arab Emirates,ARE,Middle East,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+India,IND,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+China,CHN,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Japan,JPN,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+South Korea,KOR,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Thailand,THA,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Indonesia,IDN,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Philippines,PHL,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Vietnam,VNM,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Singapore,SGP,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Malaysia,MYS,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Pakistan,PAK,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Afghanistan,AFG,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Kazakhstan,KAZ,Asia,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+Australia,AUS,Oceania,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+New Zealand,NZL,Oceania,Stimulants,Cocaine,recreational,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Cocaine,2026-06
+United States,USA,Americas,Nootropics,Modafinil,general,Prescription only,US Schedule IV: lawful only with a prescription.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Canada,CAN,Americas,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Mexico,MEX,Americas,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Brazil,BRA,Americas,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Argentina,ARG,Americas,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Colombia,COL,Americas,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Uruguay,URY,Americas,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Chile,CHL,Americas,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Peru,PER,Americas,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Bolivia,BOL,Americas,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Ecuador,ECU,Americas,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+United Kingdom,GBR,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+France,FRA,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Germany,DEU,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Spain,ESP,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Portugal,PRT,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Italy,ITA,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Netherlands,NLD,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Belgium,BEL,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Switzerland,CHE,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Austria,AUT,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Sweden,SWE,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Norway,NOR,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Denmark,DNK,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Finland,FIN,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Iceland,ISL,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Ireland,IRL,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Poland,POL,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Czechia,CZE,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Greece,GRC,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Romania,ROU,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Hungary,HUN,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Russia,RUS,Europe,Nootropics,Modafinil,general,Illegal,Modafinil is a banned substance in Russia.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Ukraine,UKR,Europe,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+South Africa,ZAF,Africa,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Morocco,MAR,Africa,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Nigeria,NGA,Africa,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Egypt,EGY,Africa,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Kenya,KEN,Africa,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Ghana,GHA,Africa,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Israel,ISR,Middle East,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Turkey,TUR,Middle East,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Saudi Arabia,SAU,Middle East,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Iran,IRN,Middle East,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+United Arab Emirates,ARE,Middle East,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+India,IND,Asia,Nootropics,Modafinil,general,Unregulated/grey-market,"Prescription drug, but widely sold without one in practice.",Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+China,CHN,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Japan,JPN,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+South Korea,KOR,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Thailand,THA,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Indonesia,IDN,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Philippines,PHL,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Vietnam,VNM,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Singapore,SGP,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Malaysia,MYS,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Pakistan,PAK,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Afghanistan,AFG,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Kazakhstan,KAZ,Asia,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+Australia,AUS,Oceania,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+New Zealand,NZL,Oceania,Nootropics,Modafinil,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Modafinil,2026-06
+United States,USA,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,Not approved as a drug or dietary supplement; sold online in a grey market.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Canada,CAN,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Mexico,MEX,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Brazil,BRA,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Argentina,ARG,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Colombia,COL,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Uruguay,URY,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Chile,CHL,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Peru,PER,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Bolivia,BOL,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Ecuador,ECU,Americas,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+United Kingdom,GBR,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+France,FRA,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Germany,DEU,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Spain,ESP,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Portugal,PRT,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Italy,ITA,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Netherlands,NLD,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Belgium,BEL,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Switzerland,CHE,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Austria,AUT,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Sweden,SWE,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Norway,NOR,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Denmark,DNK,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Finland,FIN,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Iceland,ISL,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Ireland,IRL,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Poland,POL,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Czechia,CZE,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Greece,GRC,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Romania,ROU,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Hungary,HUN,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Russia,RUS,Europe,Nootropics,Phenibut,general,Prescription only,Sold as a licensed medicine.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Ukraine,UKR,Europe,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+South Africa,ZAF,Africa,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Morocco,MAR,Africa,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Nigeria,NGA,Africa,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Egypt,EGY,Africa,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Kenya,KEN,Africa,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Ghana,GHA,Africa,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Israel,ISR,Middle East,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Turkey,TUR,Middle East,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Saudi Arabia,SAU,Middle East,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Iran,IRN,Middle East,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+United Arab Emirates,ARE,Middle East,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+India,IND,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+China,CHN,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Japan,JPN,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+South Korea,KOR,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Thailand,THA,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Indonesia,IDN,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Philippines,PHL,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Vietnam,VNM,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Singapore,SGP,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Malaysia,MYS,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Pakistan,PAK,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Afghanistan,AFG,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Kazakhstan,KAZ,Asia,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+Australia,AUS,Oceania,Nootropics,Phenibut,general,Prescription only,Schedule 4 (prescription only) since 2018.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+New Zealand,NZL,Oceania,Nootropics,Phenibut,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Phenibut,2026-06
+United States,USA,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,"Not FDA-approved; not a lawful dietary-supplement ingredient, sold in a grey market.",Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Canada,CAN,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Mexico,MEX,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Brazil,BRA,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Argentina,ARG,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Colombia,COL,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Uruguay,URY,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Chile,CHL,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Peru,PER,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Bolivia,BOL,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Ecuador,ECU,Americas,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+United Kingdom,GBR,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+France,FRA,Europe,Nootropics,Piracetam,general,Prescription only,Licensed prescription medicine across much of the EU.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Germany,DEU,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Spain,ESP,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Portugal,PRT,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Italy,ITA,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Netherlands,NLD,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Belgium,BEL,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Switzerland,CHE,Europe,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Austria,AUT,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Sweden,SWE,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Norway,NOR,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Denmark,DNK,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Finland,FIN,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Iceland,ISL,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Ireland,IRL,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Poland,POL,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Czechia,CZE,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Greece,GRC,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Romania,ROU,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Hungary,HUN,Europe,Nootropics,Piracetam,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Russia,RUS,Europe,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Ukraine,UKR,Europe,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+South Africa,ZAF,Africa,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Morocco,MAR,Africa,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Nigeria,NGA,Africa,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Egypt,EGY,Africa,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Kenya,KEN,Africa,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Ghana,GHA,Africa,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Israel,ISR,Middle East,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Turkey,TUR,Middle East,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Saudi Arabia,SAU,Middle East,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Iran,IRN,Middle East,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+United Arab Emirates,ARE,Middle East,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+India,IND,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+China,CHN,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Japan,JPN,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+South Korea,KOR,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Thailand,THA,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Indonesia,IDN,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Philippines,PHL,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Vietnam,VNM,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Singapore,SGP,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Malaysia,MYS,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Pakistan,PAK,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Afghanistan,AFG,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Kazakhstan,KAZ,Asia,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+Australia,AUS,Oceania,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+New Zealand,NZL,Oceania,Nootropics,Piracetam,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Piracetam,2026-06
+United States,USA,Americas,Peptides,BPC-157,general,Unregulated/grey-market,Not an approved drug; FDA moved to bar it from compounding (2023). Banned by WADA in sport.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Canada,CAN,Americas,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Mexico,MEX,Americas,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Brazil,BRA,Americas,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Argentina,ARG,Americas,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Colombia,COL,Americas,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Uruguay,URY,Americas,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Chile,CHL,Americas,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Peru,PER,Americas,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Bolivia,BOL,Americas,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Ecuador,ECU,Americas,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+United Kingdom,GBR,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+France,FRA,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Germany,DEU,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Spain,ESP,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Portugal,PRT,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Italy,ITA,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Netherlands,NLD,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Belgium,BEL,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Switzerland,CHE,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Austria,AUT,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Sweden,SWE,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Norway,NOR,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Denmark,DNK,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Finland,FIN,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Iceland,ISL,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Ireland,IRL,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Poland,POL,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Czechia,CZE,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Greece,GRC,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Romania,ROU,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Hungary,HUN,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Russia,RUS,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Ukraine,UKR,Europe,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+South Africa,ZAF,Africa,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Morocco,MAR,Africa,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Nigeria,NGA,Africa,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Egypt,EGY,Africa,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Kenya,KEN,Africa,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Ghana,GHA,Africa,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Israel,ISR,Middle East,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Turkey,TUR,Middle East,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Saudi Arabia,SAU,Middle East,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Iran,IRN,Middle East,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+United Arab Emirates,ARE,Middle East,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+India,IND,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+China,CHN,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Japan,JPN,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+South Korea,KOR,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Thailand,THA,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Indonesia,IDN,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Philippines,PHL,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Vietnam,VNM,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Singapore,SGP,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Malaysia,MYS,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Pakistan,PAK,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Afghanistan,AFG,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Kazakhstan,KAZ,Asia,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+Australia,AUS,Oceania,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+New Zealand,NZL,Oceania,Peptides,BPC-157,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/BPC-157,2026-06
+United States,USA,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,Not approved; sold illicitly as a 'research chemical'.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Canada,CAN,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Mexico,MEX,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Brazil,BRA,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Argentina,ARG,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Colombia,COL,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Uruguay,URY,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Chile,CHL,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Peru,PER,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Bolivia,BOL,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Ecuador,ECU,Americas,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+United Kingdom,GBR,Europe,Peptides,Melanotan II,general,Illegal,Illegal to sell for human use; sold illicitly.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+France,FRA,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Germany,DEU,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Spain,ESP,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Portugal,PRT,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Italy,ITA,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Netherlands,NLD,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Belgium,BEL,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Switzerland,CHE,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Austria,AUT,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Sweden,SWE,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Norway,NOR,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Denmark,DNK,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Finland,FIN,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Iceland,ISL,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Ireland,IRL,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Poland,POL,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Czechia,CZE,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Greece,GRC,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Romania,ROU,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Hungary,HUN,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Russia,RUS,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Ukraine,UKR,Europe,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+South Africa,ZAF,Africa,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Morocco,MAR,Africa,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Nigeria,NGA,Africa,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Egypt,EGY,Africa,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Kenya,KEN,Africa,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Ghana,GHA,Africa,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Israel,ISR,Middle East,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Turkey,TUR,Middle East,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Saudi Arabia,SAU,Middle East,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Iran,IRN,Middle East,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+United Arab Emirates,ARE,Middle East,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+India,IND,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+China,CHN,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Japan,JPN,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+South Korea,KOR,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Thailand,THA,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Indonesia,IDN,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Philippines,PHL,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Vietnam,VNM,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Singapore,SGP,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Malaysia,MYS,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Pakistan,PAK,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Afghanistan,AFG,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Kazakhstan,KAZ,Asia,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+Australia,AUS,Oceania,Peptides,Melanotan II,general,Illegal,Prohibited; supply for human use is illegal.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+New Zealand,NZL,Oceania,Peptides,Melanotan II,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Melanotan_II,2026-06
+United States,USA,Americas,Herbal,Kratom,general,Legal,Legal federally; banned in a handful of states and cities.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Canada,CAN,Americas,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Mexico,MEX,Americas,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Brazil,BRA,Americas,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Argentina,ARG,Americas,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Colombia,COL,Americas,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Uruguay,URY,Americas,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Chile,CHL,Americas,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Peru,PER,Americas,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Bolivia,BOL,Americas,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Ecuador,ECU,Americas,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+United Kingdom,GBR,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+France,FRA,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Germany,DEU,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Spain,ESP,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Portugal,PRT,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Italy,ITA,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Netherlands,NLD,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Belgium,BEL,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Switzerland,CHE,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Austria,AUT,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Sweden,SWE,Europe,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Norway,NOR,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Denmark,DNK,Europe,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Finland,FIN,Europe,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Iceland,ISL,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Ireland,IRL,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Poland,POL,Europe,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Czechia,CZE,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Greece,GRC,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Romania,ROU,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Hungary,HUN,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Russia,RUS,Europe,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Ukraine,UKR,Europe,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+South Africa,ZAF,Africa,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Morocco,MAR,Africa,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Nigeria,NGA,Africa,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Egypt,EGY,Africa,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Kenya,KEN,Africa,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Ghana,GHA,Africa,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Israel,ISR,Middle East,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Turkey,TUR,Middle East,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Saudi Arabia,SAU,Middle East,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Iran,IRN,Middle East,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+United Arab Emirates,ARE,Middle East,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+India,IND,Asia,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+China,CHN,Asia,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Japan,JPN,Asia,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+South Korea,KOR,Asia,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Thailand,THA,Asia,Herbal,Kratom,general,Legal,Re-legalised in 2021 after decades of prohibition.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Indonesia,IDN,Asia,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Philippines,PHL,Asia,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Vietnam,VNM,Asia,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Singapore,SGP,Asia,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Malaysia,MYS,Asia,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Pakistan,PAK,Asia,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Afghanistan,AFG,Asia,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Kazakhstan,KAZ,Asia,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+Australia,AUS,Oceania,Herbal,Kratom,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+New Zealand,NZL,Oceania,Herbal,Kratom,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kratom,2026-06
+United States,USA,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Canada,CAN,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Mexico,MEX,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Brazil,BRA,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Argentina,ARG,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Colombia,COL,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Uruguay,URY,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Chile,CHL,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Peru,PER,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Bolivia,BOL,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Ecuador,ECU,Americas,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+United Kingdom,GBR,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+France,FRA,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Germany,DEU,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Spain,ESP,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Portugal,PRT,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Italy,ITA,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Netherlands,NLD,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Belgium,BEL,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Switzerland,CHE,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Austria,AUT,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Sweden,SWE,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Norway,NOR,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Denmark,DNK,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Finland,FIN,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Iceland,ISL,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Ireland,IRL,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Poland,POL,Europe,Herbal,Kava,general,Illegal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Czechia,CZE,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Greece,GRC,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Romania,ROU,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Hungary,HUN,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Russia,RUS,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Ukraine,UKR,Europe,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+South Africa,ZAF,Africa,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Morocco,MAR,Africa,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Nigeria,NGA,Africa,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Egypt,EGY,Africa,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Kenya,KEN,Africa,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Ghana,GHA,Africa,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Israel,ISR,Middle East,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Turkey,TUR,Middle East,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Saudi Arabia,SAU,Middle East,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Iran,IRN,Middle East,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+United Arab Emirates,ARE,Middle East,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+India,IND,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+China,CHN,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Japan,JPN,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+South Korea,KOR,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Thailand,THA,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Indonesia,IDN,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Philippines,PHL,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Vietnam,VNM,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Singapore,SGP,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Malaysia,MYS,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Pakistan,PAK,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Afghanistan,AFG,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Kazakhstan,KAZ,Asia,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+Australia,AUS,Oceania,Herbal,Kava,general,Legal,Personal import allowed in limited quantities; commercial controls apply.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+New Zealand,NZL,Oceania,Herbal,Kava,general,Legal,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Kava,2026-06
+United States,USA,Americas,Anabolics / SARMs,Anabolic steroids,general,Prescription only,US Schedule III: prescription only; non-medical possession is a crime.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Canada,CAN,Americas,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Mexico,MEX,Americas,Anabolics / SARMs,Anabolic steroids,general,Unregulated/grey-market,Many anabolic steroids are sold over the counter in pharmacies.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Brazil,BRA,Americas,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Argentina,ARG,Americas,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Colombia,COL,Americas,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Uruguay,URY,Americas,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Chile,CHL,Americas,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Peru,PER,Americas,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Bolivia,BOL,Americas,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Ecuador,ECU,Americas,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+United Kingdom,GBR,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+France,FRA,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Germany,DEU,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Spain,ESP,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Portugal,PRT,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Italy,ITA,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Netherlands,NLD,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Belgium,BEL,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Switzerland,CHE,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Austria,AUT,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Sweden,SWE,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Norway,NOR,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Denmark,DNK,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Finland,FIN,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Iceland,ISL,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Ireland,IRL,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Poland,POL,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Czechia,CZE,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Greece,GRC,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Romania,ROU,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Hungary,HUN,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Russia,RUS,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Ukraine,UKR,Europe,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+South Africa,ZAF,Africa,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Morocco,MAR,Africa,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Nigeria,NGA,Africa,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Egypt,EGY,Africa,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Kenya,KEN,Africa,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Ghana,GHA,Africa,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Israel,ISR,Middle East,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Turkey,TUR,Middle East,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Saudi Arabia,SAU,Middle East,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Iran,IRN,Middle East,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+United Arab Emirates,ARE,Middle East,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+India,IND,Asia,Anabolics / SARMs,Anabolic steroids,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+China,CHN,Asia,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Japan,JPN,Asia,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+South Korea,KOR,Asia,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Thailand,THA,Asia,Anabolics / SARMs,Anabolic steroids,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Indonesia,IDN,Asia,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Philippines,PHL,Asia,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Vietnam,VNM,Asia,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Singapore,SGP,Asia,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Malaysia,MYS,Asia,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Pakistan,PAK,Asia,Anabolics / SARMs,Anabolic steroids,general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Afghanistan,AFG,Asia,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Kazakhstan,KAZ,Asia,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+Australia,AUS,Oceania,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+New Zealand,NZL,Oceania,Anabolics / SARMs,Anabolic steroids,general,Prescription only,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Anabolic_steroid,2026-06
+United States,USA,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,Not approved for human use; sold as 'research chemicals'. Banned by WADA in sport.,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Canada,CAN,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Mexico,MEX,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Brazil,BRA,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Argentina,ARG,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Colombia,COL,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Uruguay,URY,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Chile,CHL,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Peru,PER,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Bolivia,BOL,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Ecuador,ECU,Americas,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+United Kingdom,GBR,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+France,FRA,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Germany,DEU,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Spain,ESP,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Portugal,PRT,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Italy,ITA,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Netherlands,NLD,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Belgium,BEL,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Switzerland,CHE,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Austria,AUT,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Sweden,SWE,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Norway,NOR,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Denmark,DNK,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Finland,FIN,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Iceland,ISL,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Ireland,IRL,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Poland,POL,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Czechia,CZE,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Greece,GRC,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Romania,ROU,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Hungary,HUN,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Russia,RUS,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Ukraine,UKR,Europe,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+South Africa,ZAF,Africa,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Morocco,MAR,Africa,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Nigeria,NGA,Africa,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Egypt,EGY,Africa,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Kenya,KEN,Africa,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Ghana,GHA,Africa,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Israel,ISR,Middle East,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Turkey,TUR,Middle East,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Saudi Arabia,SAU,Middle East,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Iran,IRN,Middle East,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+United Arab Emirates,ARE,Middle East,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+India,IND,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+China,CHN,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Japan,JPN,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+South Korea,KOR,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Thailand,THA,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Indonesia,IDN,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Philippines,PHL,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Vietnam,VNM,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Singapore,SGP,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Malaysia,MYS,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Pakistan,PAK,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Afghanistan,AFG,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Kazakhstan,KAZ,Asia,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+Australia,AUS,Oceania,Anabolics / SARMs,SARMs (Ostarine),general,Prescription only,Schedule 4 (prescription only).,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06
+New Zealand,NZL,Oceania,Anabolics / SARMs,SARMs (Ostarine),general,Unregulated/grey-market,,Curated snapshot; verify against source_url,https://en.wikipedia.org/wiki/Selective_androgen_receptor_modulator,2026-06

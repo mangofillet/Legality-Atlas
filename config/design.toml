@@ -1,0 +1,36 @@
+# Single source of truth for the dashboard's visual design.
+# Read once by src/graphs.py (Plotly) and app.py (CSS) so the map, legend and
+# UI stay in sync.
+
+[palette]
+background = "#0d0d0d"   # app background
+surface    = "#1a1a1a"   # cards / panels
+border     = "#2a2a2a"
+text       = "#ffffff"
+muted      = "#888888"
+accent     = "#00cfcf"   # cyan technical accent
+land_nodata = "#2b2b2b"  # countries with no data on the map
+ocean      = "#0d0d0d"
+
+# Status -> colour. Order here is also the legend / category order.
+[status_colors]
+"Legal"                    = "#2ecc71"
+"Decriminalized"           = "#f1c40f"
+"Medical/therapeutic only" = "#00cfcf"
+"Prescription only"        = "#9b59b6"
+"Unregulated/grey-market"  = "#e67e22"
+"Illegal"                  = "#e74c3c"
+"No data"                  = "#3a3a3a"
+
+# Colour for each catalog COARSE legal class (used by the class-level map shown
+# when a non-curated catalog substance is clicked).
+[catalog_class_colors]
+"Controlled / illegal in most countries" = "#e74c3c"
+"Often controlled (varies)"               = "#e67e22"
+"Prescription / controlled medicine"      = "#9b59b6"
+"Research chemical (often unscheduled)"   = "#7f8c8d"
+"Supplement / often unregulated"          = "#27ae60"
+"Supplement / OTC"                        = "#2ecc71"
+"Legal / age-restricted"                  = "#2ecc71"
+"Varies — see country map"                = "#00cfcf"
+"Varies / see source"                     = "#3a3a3a"
