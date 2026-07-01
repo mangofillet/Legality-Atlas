@@ -9,3 +9,4 @@ uv.lock
 
 # OS
 .DS_Store
+.venv_shot/

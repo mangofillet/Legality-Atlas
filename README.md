@@ -1,5 +1,7 @@
 # Legality Atlas
 
+![Legality Atlas — legal status of substances by country](docs/hero.png)
+
 A clean, technical **Streamlit dashboard** mapping the legal status of drugs,
 psychedelics, nootropics, peptides and related substances **by country**.
 
